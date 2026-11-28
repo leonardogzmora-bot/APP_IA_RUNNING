@@ -1,0 +1,6 @@
+{
+  "name": "RunTracker Sheets",
+  "description": "Aplicación móvil-first para registrar entrenamientos de carrera, caminata y trail, calcular el ritmo en tiempo real, analizar sesiones con Gemini y enviar registros a Google Sheets vía Apps Script.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
